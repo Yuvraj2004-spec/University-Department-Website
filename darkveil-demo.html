@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkVeil Neural Background - BTFT CU</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        body {
+            background: #060010;
+            color: white;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .demo-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+        }
+        
+        .content-box {
+            background: rgba(15, 5, 32, 0.9);
+            padding: 60px 40px;
+            border-radius: 20px;
+            border: 2px solid rgba(180, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            max-width: 900px;
+            box-shadow: 0 20px 60px rgba(180, 0, 0, 0.3);
+        }
+        
+        .demo-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #b40000, #ff4444);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .cu-badge {
+            background: linear-gradient(135deg, #b40000, #8B0000);
+            border: none;
+            padding: 10px 20px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section with Neural Pattern -->
+    <section class="demo-section darkveil-background" data-hueshift="0" data-noise="0.02" data-scanline="0.1" data-speed="0.5" data-scanfreq="0.5" data-warp="0.3">
+        <div class="content-box text-center">
+            <div class="mb-4">
+                <img src="assets/images/cu-logo.png" alt="CU Logo" style="width: 100px; height: auto;" onerror="this.style.display='none'">
+            </div>
+            <h1 class="demo-title">DarkVeil Neural Background</h1>
+            <p class="lead mb-4">CPPN-generated patterns with CU Red theme</p>
+            <p class="text-muted">Advanced neural network visualization converted to WebGL</p>
+            <div class="mt-4">
+                <span class="badge cu-badge me-2"><i class="fas fa-brain me-1"></i> Neural Pattern</span>
+                <span class="badge bg-dark"><i class="fas fa-university me-1"></i> CU Themed</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="demo-section darkveil-background" data-hueshift="20" data-noise="0.03" data-scanline="0.15" data-speed="0.3" data-warp="0.5">
+        <div class="content-box">
+            <h2 class="h1 mb-4 text-danger">
+                <i class="fas fa-dna me-3"></i>
+                Department of Biotechnology
+            </h2>
+            <p class="lead mb-4">This neural network pattern creates organic, flowing visualizations inspired by biological systems</p>
+            
+            <div class="row g-4 mt-4">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start">
+                        <i class="fas fa-atom text-danger me-3 mt-1 fs-4"></i>
+                        <div>
+                            <h5>CPPN Architecture</h5>
+                            <p class="text-muted mb-0">Compositional Pattern Producing Networks generate complex organic patterns</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start">
+                        <i class="fas fa-microchip text-danger me-3 mt-1 fs-4"></i>
+                        <div>
+                            <h5>Hardware Accelerated</h5>
+                            <p class="text-muted mb-0">Pure WebGL rendering for smooth, performant animations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start">
+                        <i class="fas fa-palette text-danger me-3 mt-1 fs-4"></i>
+                        <div>
+                            <h5>CU Color Scheme</h5>
+                            <p class="text-muted mb-0">Themed with Chandigarh University's signature red color</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start">
+                        <i class="fas fa-sliders-h text-danger me-3 mt-1 fs-4"></i>
+                        <div>
+                            <h5>Fully Customizable</h5>
+                            <p class="text-muted mb-0">Control hue, noise, scanlines, warp, and animation speed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Use Section -->
+    <section class="demo-section darkveil-background" data-hueshift="-20" data-noise="0.01" data-scanline="0.05" data-speed="0.7" data-scanfreq="1" data-warp="0.2">
+        <div class="content-box">
+            <h2 class="h1 mb-4"><i class="fas fa-code me-3 text-danger"></i>How to Use</h2>
+            <p class="lead mb-4">Add the class and data attributes to any section:</p>
+            <div class="bg-dark p-4 rounded mb-4">
+                <code style="color: #00d9ff; line-height: 1.8;">
+                    &lt;section class="<span style="color: #ff6b6b;">darkveil-background</span>"<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data-hueshift="<span style="color: #ffd700;">0</span>"<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data-noise="<span style="color: #ffd700;">0.02</span>"<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data-scanline="<span style="color: #ffd700;">0.1</span>"<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data-speed="<span style="color: #ffd700;">0.5</span>"<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data-scanfreq="<span style="color: #ffd700;">0.5</span>"<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;data-warp="<span style="color: #ffd700;">0.3</span>"&gt;<br>
+                    &nbsp;&nbsp;&lt;!-- Your content here --&gt;<br>
+                    &lt;/section&gt;
+                </code>
+            </div>
+            
+            <div class="mt-4">
+                <h5 class="text-danger">Available Parameters:</h5>
+                <ul class="text-muted">
+                    <li><code>data-hueshift</code> - Color hue rotation in degrees (0 = red/original, try -30 to 30)</li>
+                    <li><code>data-noise</code> - Grain/noise intensity (0.0 - 0.1, default: 0.02)</li>
+                    <li><code>data-scanline</code> - Scanline effect intensity (0.0 - 1.0, default: 0.1)</li>
+                    <li><code>data-speed</code> - Animation speed multiplier (0.1 - 2.0, default: 0.5)</li>
+                    <li><code>data-scanfreq</code> - Scanline frequency (0.0 - 2.0, default: 0.5)</li>
+                    <li><code>data-warp</code> - Pattern warping amount (0.0 - 1.0, default: 0.3)</li>
+                    <li><code>data-resolution</code> - Resolution scale for performance (0.5 - 1.0, default: 1)</li>
+                </ul>
+            </div>
+
+            <div class="alert alert-danger mt-4" role="alert">
+                <i class="fas fa-info-circle me-2"></i>
+                <strong>Note:</strong> This is a GPU-intensive shader. Lower <code>data-resolution</code> to 0.5 on mobile devices for better performance.
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="demo-section darkveil-background" data-hueshift="0" data-noise="0.04" data-scanline="0.2" data-speed="0.4" data-scanfreq="0.3" data-warp="0.4">
+        <div class="content-box">
+            <h2 class="h1 mb-4">What Makes DarkVeil Special?</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card bg-dark border-danger h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger"><i class="fas fa-network-wired me-2"></i>Neural Architecture</h5>
+                            <p class="card-text text-muted">Uses a trained CPPN (Compositional Pattern Producing Network) that generates infinitely varied organic patterns based on spatial coordinates and time.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card bg-dark border-danger h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger"><i class="fas fa-infinity me-2"></i>Infinite Variation</h5>
+                            <p class="card-text text-muted">Never see the same pattern twice. The neural network continuously evolves, creating unique visualizations at every moment.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card bg-dark border-danger h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger"><i class="fas fa-tachometer-alt me-2"></i>Optimized Performance</h5>
+                            <p class="card-text text-muted">Converted from React/OGL to pure WebGL for maximum compatibility and performance across all devices.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card bg-dark border-danger h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger"><i class="fas fa-university me-2"></i>CU Branded</h5>
+                            <p class="card-text text-muted">Specifically themed with Chandigarh University's red color palette, perfect for official department websites.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to main site -->
+    <div class="text-center py-5">
+        <a href="index.html" class="btn btn-danger btn-lg">
+            <i class="fas fa-home me-2"></i>Back to Main Website
+        </a>
+        <a href="silk-demo.html" class="btn btn-outline-light btn-lg ms-3">
+            <i class="fas fa-wave-square me-2"></i>View Silk Demo
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/darkveil-background.js"></script>
+</body>
+</html>

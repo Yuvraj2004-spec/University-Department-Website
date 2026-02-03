@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Dept. of Biotechnology & Food Technology</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-dna"></i> BTFT | CU</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+                    <li class="nav-item"><a class="nav-link" href="labs.html">Labs & Research</a></li>
+                    <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="why-join.html">Why Join Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events & Notices</a></li>
+                    <li class="nav-item"><a class="nav-link" href="downloads.html">Downloads</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="display-4 text-white fw-bold">Contact Us</h1>
+            <p class="lead text-white-50">Get in Touch with Our Department</p>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Contact Information -->
+                <div class="col-lg-4">
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Our Location</h4>
+                        <p>8TH FLOOR, BLOCK: B4<br>
+                        Chandigarh University<br>
+                        Mohali, Punjab, India</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email Us</h4>
+                        <p>
+                            <a href="mailto:hod.uie.biotech@cumail.in" class="text-decoration-none">
+                                hod.uie.biotech@cumail.in
+                            </a>
+                        </p>
+                        <p class="small text-muted">For general inquiries and admissions</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Call Us</h4>
+                        <p>
+                            <a href="tel:+911234567890" class="text-decoration-none">
+                                +91 123 456 7890
+                            </a>
+                        </p>
+                        <p class="small text-muted">Mon - Fri, 9:00 AM - 5:00 PM</p>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <h4>Follow Us</h4>
+                        <div class="social-links-contact">
+                            <a href="https://www.instagram.com/bioinnovatorssociety.btft.uie" target="_blank" class="social-link-contact">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://m.facebook.com/61577898037261/" target="_blank" class="social-link-contact">
+                                <i class="fab fa-facebook"></i>
+                                <span>Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <div class="contact-form-container">
+                        <h2 class="mb-4">Send Us a Message</h2>
+                        <p class="text-muted mb-4">Have questions? Fill out the form below and we'll get back to you as soon as possible.</p>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name *</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name *</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="col-12">
+                                    <label for="subject" class="form-label">Subject *</label>
+                                    <select class="form-select" id="subject" required>
+                                        <option value="">Select a subject</option>
+                                        <option value="admission">Admission Inquiry</option>
+                                        <option value="research">Research Collaboration</option>
+                                        <option value="faculty">Faculty Related</option>
+                                        <option value="labs">Lab Facilities</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="message" rows="6" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div id="formSuccess" class="alert alert-success mt-3" style="display: none;">
+                            <i class="fas fa-check-circle me-2"></i>
+                            Thank you for your message! We'll get back to you soon.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="section-title text-center mb-4">Find Us on Campus</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="col-12 mt-4">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.6180823153845!2d76.5742!3d30.7046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fee906da6f81f%3A0x512998f16ce508d2!2sChandigarh%20University!5e0!3m2!1sen!2sin!4v1234567890"
+                            width="100%" 
+                            height="450" 
+                            style="border:0; border-radius: 15px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Office Hours -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="section-title text-center mb-4">Office Hours</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="col-lg-8 mx-auto mt-4">
+                    <div class="office-hours-card">
+                        <div class="row text-center">
+                            <div class="col-md-4 mb-3">
+                                <div class="office-hour-item">
+                                    <i class="fas fa-calendar-day text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5>Weekdays</h5>
+                                    <p class="mb-0">Monday - Friday</p>
+                                    <p class="text-primary fw-bold">9:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="office-hour-item">
+                                    <i class="fas fa-calendar-week text-success mb-2" style="font-size: 2rem;"></i>
+                                    <h5>Saturday</h5>
+                                    <p class="mb-0">Limited Hours</p>
+                                    <p class="text-success fw-bold">10:00 AM - 2:00 PM</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="office-hour-item">
+                                    <i class="fas fa-calendar-times text-danger mb-2" style="font-size: 2rem;"></i>
+                                    <h5>Sunday</h5>
+                                    <p class="mb-0">Closed</p>
+                                    <p class="text-danger fw-bold">Holiday</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-3"><i class="fas fa-dna me-2"></i>About Us</h5>
+                    <p class="text-white-50">Department of Biotechnology & Food Technology Engineering at Chandigarh University.</p>
+                    <div class="social-links mt-3">
+                        <a href="https://www.instagram.com/bioinnovatorssociety.btft.uie" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://m.facebook.com/61577898037261/" target="_blank" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-3">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="downloads.html">Downloads</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-3">Contact</h5>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>8TH FLOOR, BLOCK: B4, CU Mohali</li>
+                        <li class="mb-2"><i class="fas fa-envelope me-2"></i>hod.uie.biotech@cumail.in</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

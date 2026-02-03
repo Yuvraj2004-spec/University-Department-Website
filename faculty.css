@@ -1,0 +1,537 @@
+/* ========================================
+   FACULTY PAGE STYLES
+======================================== */
+
+/* Faculty Cards Grid */
+.faculty-section {
+    background: var(--bg-dark);
+}
+
+.faculty-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.faculty-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-color);
+    box-shadow: 0 15px 40px rgba(132, 0, 255, 0.3);
+}
+
+.faculty-image {
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+}
+
+.faculty-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.faculty-card:hover .faculty-image img {
+    transform: scale(1.1);
+}
+
+.faculty-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(6, 0, 16, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.faculty-card:hover .faculty-overlay {
+    opacity: 1;
+}
+
+.faculty-info {
+    padding: 1.5rem;
+    flex-grow: 1;
+}
+
+.faculty-info h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+}
+
+.faculty-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.faculty-badges .badge {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.8rem;
+}
+
+/* Bento Grid Styles */
+.bento-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    padding: 2rem 0;
+}
+
+/* Faculty Modals */
+.modal-content {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-body h6 {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.modal-body ul {
+    color: var(--text-secondary);
+}
+
+.modal-body p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+/* Achievement Cards in Achievements Page */
+.achievement-stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.achievement-stat-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-color);
+    box-shadow: 0 15px 40px rgba(132, 0, 255, 0.3);
+}
+
+.achievement-stat-card .stat-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.achievement-stat-card .stat-icon.bg-success {
+    background: linear-gradient(135deg, #28a745, #20c997);
+}
+
+.achievement-stat-card .stat-icon.bg-primary {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+}
+
+.achievement-stat-card .stat-icon.bg-info {
+    background: linear-gradient(135deg, #17a2b8, #138496);
+}
+
+.achievement-stat-card .stat-icon.bg-warning {
+    background: linear-gradient(135deg, #ffc107, #ff9800);
+}
+
+.achievement-stat-card h3 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 0.5rem 0;
+}
+
+.achievement-stat-card p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.research-impact-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.research-impact-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+}
+
+.research-impact-card i {
+    font-size: 4rem;
+    color: rgba(132, 0, 255, 0.1);
+    position: absolute;
+    bottom: -10px;
+    right: 10px;
+}
+
+.research-impact-card h3 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    position: relative;
+    z-index: 1;
+}
+
+.research-impact-card p {
+    color: var(--text-secondary);
+    position: relative;
+    z-index: 1;
+    margin: 0;
+}
+
+/* Events Page Styles */
+.event-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 2rem;
+    transition: all 0.3s ease;
+}
+
+.event-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 30px rgba(132, 0, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+.event-date .date-box {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    min-width: 80px;
+}
+
+.event-date .day {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1;
+}
+
+.event-date .month {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-transform: uppercase;
+}
+
+.event-details {
+    flex: 1;
+}
+
+.event-details h4 {
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.past-event-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.past-event-card:hover {
+    border-color: var(--primary-color);
+    transform: translateX(5px);
+}
+
+.notices-sidebar {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2rem;
+    position: sticky;
+    top: 100px;
+}
+
+.notice-item {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.notice-item:last-child {
+    border-bottom: none;
+}
+
+.notice-item.new::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--primary-color);
+}
+
+.notice-badge {
+    display: inline-block;
+    background: var(--primary-color);
+    color: white;
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.notice-item h5 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+}
+
+/* Downloads Page Styles */
+.download-section {
+    margin-bottom: 3rem;
+}
+
+.download-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: all 0.3s ease;
+}
+
+.download-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 5px 20px rgba(132, 0, 255, 0.2);
+    transform: translateY(-3px);
+    color: var(--text-primary);
+}
+
+.download-icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(132, 0, 255, 0.1);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    flex-shrink: 0;
+}
+
+.download-info {
+    flex: 1;
+}
+
+.download-info h5 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+}
+
+.download-action {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.download-sidebar {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2rem;
+}
+
+.info-box {
+    background: rgba(132, 0, 255, 0.05);
+    border: 1px solid rgba(132, 0, 255, 0.2);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.info-box h6 {
+    margin-bottom: 0.5rem;
+}
+
+/* Contact Page Styles */
+.contact-info-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 30px rgba(132, 0, 255, 0.2);
+}
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.contact-info-card h4 {
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+.social-links-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.social-link-contact {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    background: rgba(132, 0, 255, 0.1);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-link-contact:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: translateX(5px);
+}
+
+.social-link-contact i {
+    font-size: 1.5rem;
+}
+
+.contact-form-container {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2.5rem;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(132, 0, 255, 0.25);
+    color: var(--text-primary);
+}
+
+.contact-form .form-label {
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.office-hours-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 2rem;
+}
+
+.office-hour-item {
+    padding: 1rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .event-card {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .event-date .date-box {
+        display: inline-block;
+    }
+    
+    .notices-sidebar {
+        position: static;
+    }
+    
+    .faculty-image {
+        height: 250px;
+    }
+}
+
+@media (max-width: 576px) {
+    .download-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .achievement-stat-card h3 {
+        font-size: 2rem;
+    }
+    
+    .research-impact-card h3 {
+        font-size: 2.5rem;
+    }
+}
